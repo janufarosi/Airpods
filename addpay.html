@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airpods Add payment page</title>
+    <link rel="stylesheet" href="CSS/airpods.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+    <!--Header section-->
+    
+    <header>
+       
+        <div class="head1">
+        <img src="image/logo.png" alt="image">
+        <p>airnew</p>
+       </div> 
+
+       <div class="head2">
+        <div class="head2in">
+        <a href="index.html" >Home</a>
+        <a href="product.html">Products</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="blog.html">Blogs</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="about.html">About Us</a>
+        </div>
+        <div class="head2in1">
+            <input type="search" placeholder="Search">
+             <a href="product2.html"><i class="bi bi-search"></i></a>
+        </div>
+       </div>
+
+       <div class="head3">
+        <div class="head31">
+            <a href="#head31"><img src="image/logo2.png" alt="image"></a>
+           
+            <div class="head31in" id="head31">
+              <h3>My Accounts</h3>
+             <a href="#"><i class="bi bi-x"></i></a>              <a href="perinf.html">Account Information</a>
+              <a href="myorder.html">My Order</a>
+              <a href="track.html">Tracking Order</a>
+              <a href="password.html">Password Manager</a>
+              <a href="logout.html">Logout</a>
+            </div>
+
+
+
+        </div>
+        <a href="heart.html"><i class="bi bi-heart" ></i></a>
+        <a href="add.html"><i class="bi bi-cart"></i></a>
+        <div class="head32">
+          <a href="#bel"><i class="bi bi-bell fs-3 text-warning"></i> </a>
+
+          <div class="bell" id="bel">
+            <h3>Sales & Offers Notifications</h3>
+            <a href="#"><i class="bi bi-x"></i></a>
+            <p>🔥 Big Offer : Grab your AirPad today with up to 30% OFF!</p>
+            <P> ⏱️ Hurry! Limited - time deal on AirPad products.</P> 
+            <p> 🛍️ Your cart is waiting - don't miss out on your AirPad.</p>
+          </div>
+
+
+
+
+        </div>
+       </div>
+
+    </header>
+    
+
+
+
+<!--Add 2 section-->
+<section class="add2out">
+    <h2>Payment Section</h2>
+    <div class="bill">
+     <img src="image/myorder.png" alt="image">
+     <div class="billmid">
+        <h4>Product</h4>
+        <p>AirPad Pro Earband</p>
+        <h4>Date</h4>
+        <p>22 August 2025</p>
+        <h4>Price</h4>
+        <p class="gre">$ 29</p>
+     </div>
+
+
+
+    <div class="add2rt">
+        <h3>Order Summary</h3>
+        <hr>
+        <div class="adrt">
+            <p>Items</p>
+            <P>1</P>
+        </div>
+        <div class="adrt">
+            <p>Subtotal</p>
+            <P>$ .13</P>
+        </div>
+        <div class="adrt">
+            <p>Shipping</p>
+            <P>$ .00.0</P>
+        </div>
+        <div class="adrt">
+            <p>Taxes</p>
+            <P>$ .00.0</P>
+        </div>
+        <div class="adrt">
+            <p>Coupen Discount</p>
+            <P>$ .200</P>
+        </div>
+        <hr>
+        <div class="adrt">
+            <p>Total</p>
+            <P class="gre">$ 29</P>
+        </div>
+       
+    </div>
+
+</div>
+
+
+<div class="paymentout">
+   <p><a href="#payment">Payment ⮟</a></p>
+
+<div class="pay1" id="payment">
+    <h3>Payment</h3>
+    <p><input type="radio">Google Pay</p>
+    <p><input type="radio">Phone Pay</p>
+    <p><input type="radio">Paytm</p>
+    <a href="#payment2">OK</a>
+</div>
+
+
+
+
+<div class="pay2" id="payment2">
+    <div class="paylt">
+<label for=""> Name:</label><br>
+        <input type="text"><br>
+        <label for=""> Enter UPI ID:<br>
+        <input type="text"><br>
+        <button class="btn" id="but">Proceed</button>
+    </div>
+    <div class="payrt">
+        <img src="image/google.jpg" alt="image">
+    </div>
+</div>
+
+</div>
+
+
+
+
+
+
+
+<div class="back">
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+<script>
+    document.getElementById("but").addEventListener("click",function(){
+      const mes = document.getElementById("payment2");
+      mes.innerHTML= ` <span class="tick">&#10003;</span> <br>Payment Successfully Done!`;
+      mes.style.fontSize = "30px";
+      mes.style.width = "400px";
+    mes.style.height ="200px";
+    mes.style.textAlign = "center";
+    mes.style.display = "flex";
+mes.style.flexDirection = "column";
+mes.style.justifyContent = "center";
+mes.style.alignItems = "center";   
+ 
+
+      setTimeout(() =>{
+        window.location.href = "myorder.html"
+      },1500);
+     
+    });
+</script>
+document.getElementById("btn").addEventListener("click", function(){
+    const mes = document.getElementById("credit");
+    mes.innerHTML = "  Reservation Success ! "
+    mes.style.textAlign = "center";
+    mes.style.width = "400px";
+    mes.style.height ="200px";
+    mes.style.fontSize = "30px";
+    mes.style.color = "#725213";
+
+    setTimeout(() => {
+        window.location.href = "paylast.html"
+    }, 1500);    
+
+ });
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--Footer section-->
+
+<footer>
+    <div class="footer1">
+        <div class="ft1">
+        <img src="image/logo.png" alt="image">
+        <p>airnew</p>
+       </div> 
+       
+       <div class="foot1">
+        <h3>Customer Service</h3>
+        <p>My Account</p>
+        <p>Checkup</p>
+        <p>FAQ</p>
+        <P>Return</P>
+       </div>
+       
+       <div class="foot1">
+        <h3>Company</h3>
+        <p>About us</p>
+        <p>Blogs</p>
+        <p>Contact us</p>
+        <p>Policy</p>
+       </div>
+       
+       <div class="foot1">
+        <h3>Our information</h3>
+        <p>Privacy</p>
+        <p>Terms & Condition</p>
+        <p>Customer Feed back</p>
+       </div>
+
+       <div class="foot2">
+        <div>
+        <p>Mobile : 123-456-789</p>
+        <p>Email_Airnew@gmail.com</p>
+        <p>Address:12,north city-001</p>
+        </div>
+        <div class="foot2in">
+            <p class="i"><i class="bi bi-whatsapp"></i>&nbsp;&nbsp;
+                <i class="fab fa-facebook-f"></i>&nbsp;&nbsp;
+               <i class="fab fa-instagram"></i></p>
+        </div>
+       </div>
+
+    </div>
+    <div class="footer2">
+        <p>&copy;2025 airnew.co.All rights reserved</p>
+        <p><b>Terms & Condition | Privacy Policy</b></p>
+    </div>
+</footer>
+
+
+
+</body>
+</html>
